@@ -8,8 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 ### Changed
+
+- Bump Pillow to `>=13.0.0` to fix 52 security vulnerabilities reported by Dependabot.
+- Update certifi (transitive dependency via `pyproj`) to 2026.11.20 to fix a critical vulnerability (compromised emSign CA keys).
+- Relax the `pyproj` pin (`tools` extra) from `3.6.0` to `^3.7`, so it installs from prebuilt wheels on recent Python versions.
+
 ### Fixed
 ### Removed
+
+- Support for Python 3.10: the minimum supported version is now Python 3.11 (required by Pillow 13).
 
 ## 1.4.1
 
